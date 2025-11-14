@@ -1,0 +1,247 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.task1, .task2{
+    border: 1px solid black;
+    width: 80%;
+    margin: 2rem auto;
+    height: 4rem;
+    display: flex;
+    background-color: rgb(20, 20, 83);
+}
+.task1 .box1{
+    border: 1px solid red;
+    width: 20%;
+    height: 80%;
+    background-color: blueviolet;
+    align-content: center;                                                       
+}
+.task2 .box2{
+    height:80%;
+    width:35%;
+    background-color: rgb(64, 64, 204);
+    align-self:center ;
+    border:1px solid red;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+} 
+.task3{
+     border: 1px solid black;
+    width: 80%;
+    margin: 2rem auto;
+    height: 4rem;
+    display: flex;
+    background-color: rgb(20, 20, 83);
+    justify-content: center;
+    /* align-items: center; */
+}
+.task3 .box3s{
+    width: 20%;
+    border: 1px solid red;
+    height: 80%;
+    background-color: blueviolet;
+    align-self: center;
+    
+}
+.task3 .box3{
+    width: 60%;
+    border: 1px solid red;
+    background-color: rgb(245, 182, 10);
+    height: 80%;
+    /* align-content: center; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* align-content: center; */
+    align-self: center;
+}
+
+.task4{
+     border: 1px solid black;
+    width: 80%;
+    margin: 2rem auto;
+    height: 4rem;
+    display: flex;
+    background-color: rgb(20, 20, 83);
+    justify-content: center;
+    /* align-items: center; */
+}
+
+
+.Assi2{
+    border: 1px solid black;
+    width: 30%;
+    margin: 2rem auto;
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    background: rgb(117, 100, 100)
+
+}
+.Assi2 .box21{
+    /* border: 1px solid yellow; */
+    width: 30%;
+    height: 7rem;
+    border-radius: 50%;
+}
+
+.box21 img{
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    transition: transform 0.3s ease;
+}
+img:hover{
+    transform: scale(1.9);
+}
+@media (max-width:768px) {
+    .Assi2{
+        width: 90%;
+        flex-direction: column;
+        align-items: center;
+    }
+    
+}
+
+.assi3{
+    border: 1px solid blue;
+    width: 50%;
+    margin: 2rem auto;
+    height: 60vh;
+    
+}
+.assi3  .assi30{
+    border: 1px solid green;
+    width: 95%;
+    margin: 1rem auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    color: rgb(58, 50, 50);
+}
+.assi30 .box31{
+    border: 1px solid red;
+    width: 100%;
+    height: 3rem;
+    background-color: lightgreen;
+    text-align: center;
+    align-content: center;
+
+}
+.assi30 .box32{
+    border: 1px solid red;
+    width: 30%;
+    height: 14rem;
+    background-color: azure;
+    text-align: center;
+    align-content: center;
+
+}
+.assi30 .box33{
+    border: 1px solid red;
+    width: 65%;
+    height: 14rem;
+    background-color: bisque;
+    display: flex;
+    justify-content: space-around;
+    align-items: end;
+}
+.box33 div{
+    border: 1px solid black;
+    width: 25%;
+    height: 10vh;
+    text-align: center;
+    align-content: center;
+    background-color: lightcoral;
+    margin-bottom: 1vh;
+}
+.assi30 .box34{
+    border: 1px solid red;
+    width: 100%;
+    height: 3rem;
+    background-color: lightpink;
+    text-align: center;
+    align-content: center;
+}
+
+
+.assi4{
+    border: 1px solid black;
+    margin: 2rem auto;
+    width: 70%;
+    height: 12vh;
+    box-shadow: 2px 2px 10px grey;
+}
+    
+.assi4 .assi40{
+    /* border: 1px solid red; */
+    width: 90%;
+    margin: 0.5rem auto;
+    height: 9vh;
+    background-color: red;
+    display: flex;
+    
+}
+.assi40 .ass4Box1, .ass4Box2{
+    /* border: 1px solid black; */
+    width: 50%;
+    height: 50%;
+    align-self: center;
+
+}
+.ass4Box1 a{
+    color: white;
+    margin-left: 1rem;
+    text-decoration: none;
+    font-weight: 800;
+}
+.ass4Box2{
+    text-align: right;
+    padding-right: 1rem;
+    color: white;
+    font-weight: 600;
+}
+.ass4Box2 button{
+    width: 2rem;
+    color: red;
+    border: none;
+    background-color: white;
+    border-radius: 20%;
+}
+@media(max-width:768px){
+    .assi3{
+        width: 90%;
+    }
+    .assi4{
+        width: 100%;
+        
+    }
+    .assi40{
+        width: 90%;
+        flex-wrap: wrap;
+
+        
+    }
+    
+    .ass4Box2{
+        width: 100%;
+        text-align: left;
+        margin-top: 0.5rem;
+    }
+    .ass4Box2 input{
+        width: 80%;
+        margin-left: 1rem;
+    }
+    .ass4Box2 button{
+        margin-left: 1rem;
+    }
+    .assi40 .ass4Box1{
+        width: 100%;
+        text-align: left;
+    }
+}   
+
